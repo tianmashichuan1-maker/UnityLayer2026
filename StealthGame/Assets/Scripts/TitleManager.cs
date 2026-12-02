@@ -27,5 +27,6 @@ public class TitleManager : MonoBehaviour
     public void OnQuitButtonClicked()
     {
         Application.Quit();
+        Debug.Log("QuitButton Clicked");
     }
 }

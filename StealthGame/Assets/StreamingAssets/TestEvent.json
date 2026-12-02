@@ -1,0 +1,22 @@
+{
+	"eventName":"TestEvent",
+	"commands":[
+		{
+			"command":"spawn",
+			"value1":"RegularGhost",
+			"value2":"SpawnPosition"
+		},
+		{
+			"command":"message",
+			"value1":"イベントメッセージ\n3行x25文字まで表示可能\nあいおえおあいおえおあいおえおあいおえおあいおえお"
+		},
+		{
+			"command":"message",
+			"value1":"2ページ目のメッセージです\nページ毎にコマンドを分けます"
+		},
+		{
+			"command":"message",
+			"value1":"以上で、テストイベントを終了します"
+		}
+	]
+}
